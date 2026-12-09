@@ -1,16 +1,16 @@
 {
- "since": "2026-12-04",
+ "since": "2026-12-05",
  "por_fuente": {
-  "openalex": 19,
-  "fondo": "25 (Fútbol: entrenamiento y táctica: football training task design)",
-  "crossref": 13,
-  "pubmed": 1,
-  "arxiv": 0,
-  "sportrxiv": 1,
-  "news": 1,
-  "anteriores_marcados_de_fondo": 23
+  "openalex": 24,
+  "fondo": "25 (Aprendizaje motor y talento: \"talent development\" football)",
+  "crossref": 7,
+  "pubmed": 0,
+  "arxiv": 2,
+  "sportrxiv": 3,
+  "news": 4,
+  "anteriores_marcados_de_fondo": 25
  },
- "candidatos_nuevos": 29,
+ "candidatos_nuevos": 44,
  "errores": [
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22nonlinear+pedagogy%22%29+OR+%28%22non-linear+ped -> HTTP Error 401: Unauthorized",
   "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
