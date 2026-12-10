@@ -1,23 +1,23 @@
 {
- "since": "2026-12-05",
+ "since": "2026-12-06",
  "por_fuente": {
-  "openalex": 24,
-  "fondo": "25 (Aprendizaje motor y talento: \"talent development\" football)",
-  "crossref": 7,
-  "pubmed": 0,
-  "arxiv": 2,
+  "openalex": 44,
+  "fondo": "4 (Pedagogía no lineal / CLA: \"dinámica ecológica\" deporte)",
+  "crossref": 8,
+  "pubmed": 1,
+  "arxiv": 4,
   "sportrxiv": 3,
-  "news": 4,
-  "anteriores_marcados_de_fondo": 25
+  "news": 6,
+  "anteriores_marcados_de_fondo": 4
  },
- "candidatos_nuevos": 44,
+ "candidatos_nuevos": 36,
  "errores": [
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22nonlinear+pedagogy%22%29+OR+%28%22non-linear+ped -> HTTP Error 401: Unauthorized",
   "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22Athletic+Skills+Model%22%29+OR+%28%22pedagog%C3% -> HTTP Error 401: Unauthorized",
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22Athletic+Skills+Model%22%29+OR+%28%22pedagog%C3% -> HTTP Error 429: Too Many Requests",
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22complex+systems%22+sport+team%29+OR+%28%22dynami -> HTTP Error 401: Unauthorized",
-  "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
+  "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22complex+systems%22+sport+team%29+OR+%28%22dynami -> HTTP Error 429: Too Many Requests",
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22sistemas+din%C3%A1micos%22+f%C3%BAtbol%29+OR+%28 -> HTTP Error 401: Unauthorized",
   "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22small-sided+games%22+football%29+OR+%28%22small- -> HTTP Error 401: Unauthorized",
@@ -29,8 +29,8 @@
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22desenvolvimento+de+talentos%22+futebol%29+OR+%28 -> HTTP Error 401: Unauthorized",
   "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28f%C3%BAtbol%29+OR+%28futbol%29+OR+%28futebol%29+OR+ -> HTTP Error 401: Unauthorized",
-  "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
+  "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28f%C3%BAtbol%29+OR+%28futbol%29+OR+%28futebol%29+OR+ -> HTTP Error 429: Too Many Requests",
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28educa%C3%A7%C3%A3o+f%C3%ADsica%29+OR+%28educaci%C3% -> HTTP Error 401: Unauthorized",
-  "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28educa%C3%A7%C3%A3o+f%C3%ADsica%29+OR+%28educaci%C3% -> HTTP Error 429: Too Many Requests"
+  "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave"
  ]
 }
