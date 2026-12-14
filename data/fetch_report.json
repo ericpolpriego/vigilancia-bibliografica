@@ -1,16 +1,16 @@
 {
- "since": "2026-12-09",
+ "since": "2026-12-10",
  "por_fuente": {
-  "openalex": 72,
-  "fondo": "25 (Aprendizaje motor y talento: \"talent development\" soccer)",
-  "crossref": 20,
+  "openalex": 74,
+  "fondo": "14 (Pedagogía no lineal / CLA: \"pedagogia não linear\")",
+  "crossref": 33,
   "pubmed": 4,
-  "arxiv": 2,
+  "arxiv": 0,
   "sportrxiv": 1,
-  "news": 4,
-  "anteriores_marcados_de_fondo": 26
+  "news": 1,
+  "anteriores_marcados_de_fondo": 13
  },
- "candidatos_nuevos": 52,
+ "candidatos_nuevos": 7,
  "errores": [
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22nonlinear+pedagogy%22%29+OR+%28%22non-linear+ped -> HTTP Error 401: Unauthorized",
   "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
