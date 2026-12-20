@@ -1,16 +1,16 @@
 {
- "since": "2026-12-15",
+ "since": "2026-12-16",
  "por_fuente": {
-  "openalex": 54,
-  "fondo": "25 (Sistemas complejos en deporte: \"complex systems\" sport team)",
-  "crossref": 39,
-  "pubmed": 6,
-  "arxiv": 3,
+  "openalex": 52,
+  "fondo": "25 (Fútbol: entrenamiento y táctica: \"small-sided games\" football)",
+  "crossref": 21,
+  "pubmed": 5,
+  "arxiv": 1,
   "sportrxiv": 1,
   "news": 2,
-  "anteriores_marcados_de_fondo": 22
+  "anteriores_marcados_de_fondo": 24
  },
- "candidatos_nuevos": 14,
+ "candidatos_nuevos": 13,
  "errores": [
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22nonlinear+pedagogy%22%29+OR+%28%22non-linear+ped -> HTTP Error 401: Unauthorized",
   "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
