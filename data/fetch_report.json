@@ -1,16 +1,16 @@
 {
- "since": "2026-12-22",
+ "since": "2026-12-23",
  "por_fuente": {
-  "openalex": 39,
-  "fondo": "23 (Pedagogía no lineal / CLA: \"differential learning\" sport)",
-  "crossref": 20,
-  "pubmed": 10,
-  "arxiv": 1,
+  "openalex": 33,
+  "fondo": "25 (Sistemas complejos en deporte: \"complex adaptive systems\" sport)",
+  "crossref": 17,
+  "pubmed": 9,
+  "arxiv": 0,
   "sportrxiv": 3,
-  "news": 2,
-  "anteriores_marcados_de_fondo": 20
+  "news": 1,
+  "anteriores_marcados_de_fondo": 18
  },
- "candidatos_nuevos": 5,
+ "candidatos_nuevos": 7,
  "errores": [
   "https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22nonlinear+pedagogy%22%29+OR+%28%22non-linear+ped -> HTTP Error 401: Unauthorized",
   "OpenAlex: la clave OPENALEX_API_KEY fue rechazada; se usó el acceso sin clave",
