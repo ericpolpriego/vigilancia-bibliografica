@@ -1,1 +1,52 @@
-[]
+[
+ {
+  "id": "web:ecss-manchester-2027",
+  "source": "web",
+  "type": "event",
+  "title": "ECSS Manchester 2027 — 32nd Annual Congress of the European College of Sport Science",
+  "authors": [],
+  "venue": "ECSS",
+  "date": "2026-12-28",
+  "url": "https://sport-science.org/ecss-manchester-2027/",
+  "abstract": "",
+  "lang": "en",
+  "event_date": "2027-07-20",
+  "location": "Manchester (Reino Unido)",
+  "summary": "Congreso anual del ECSS en Manchester Central, del 20 al 23 de julio de 2027. El plazo de envío de resúmenes va del 1 de enero al 15 de febrero de 2027, sin prórroga.",
+  "why": "Es el congreso europeo de referencia donde presentar o seguir trabajo de aprendizaje motor y fútbol.",
+  "relevance": 3,
+  "topics": [
+   "futbol",
+   "aprendizaje_talento"
+  ],
+  "fulltext_url": "https://sport-science.org/ecss-manchester-2027/submission/abstract-submission/",
+  "fulltext_kind": "html",
+  "oa": true,
+  "found": "2026-12-28"
+ },
+ {
+  "id": "web:msac-2027",
+  "source": "web",
+  "type": "event",
+  "title": "Motor Skills Acquisition Conference 2027",
+  "authors": [],
+  "venue": "Kolmen kampuksen urheiluopisto",
+  "date": "2026-12-28",
+  "url": "https://www.kolmekampusta.fi/en/events/motor-skills-acquisition-conference-2027",
+  "abstract": "",
+  "lang": "en",
+  "event_date": "2027-03-17",
+  "location": "Kisakallio, Lohja (Finlandia)",
+  "summary": "Conferencia de tres días (17–19 marzo 2027) con ponencias de Keith Davids y otros, y espacio para presentar investigación y demostraciones prácticas.",
+  "why": "Reúne a referentes de dinámica ecológica y habilidades motoras con un formato muy aplicado.",
+  "relevance": 4,
+  "topics": [
+   "pedagogia_no_lineal",
+   "aprendizaje_talento"
+  ],
+  "fulltext_url": "https://www.kolmekampusta.fi/en/events/motor-skills-acquisition-conference-2027",
+  "fulltext_kind": "html",
+  "oa": true,
+  "found": "2026-12-28"
+ }
+]
